@@ -63,7 +63,9 @@ main{padding:56px clamp(20px,5vw,72px) 80px;max-width:1100px}
 .intro h3{font-family:'Manrope';font-weight:500;color:var(--teal);margin:8px 0 14px;font-size:1.1rem;letter-spacing:0}
 .intro p{color:var(--muted);max-width:62ch}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:28px}
-.stat{padding:20px 22px;border-left:3px solid var(--teal);background:var(--panel);border-radius:0 12px 12px 0}
+.stat{padding:20px 22px;border-left:3px solid var(--teal);background:rgba(15,26,46,.94);backdrop-filter:blur(10px);border-radius:0 12px 12px 0}
+.stat .pair{display:flex;gap:22px}
+.stat .pair b small{display:block;font-family:'Manrope',sans-serif;font-size:.72rem;font-weight:600;color:var(--muted);line-height:1.2}
 .stat:nth-child(even){border-color:var(--gold)}
 .stat b{display:block;font-family:'Newsreader',serif;font-size:2.2rem;line-height:1.1}
 .stat span{font-size:.85rem;color:var(--muted)}
@@ -176,11 +178,12 @@ main{padding:56px clamp(20px,5vw,72px) 80px;max-width:1100px}
 
   <div class="stats">
     <div class="stat"><b>4</b><span>Featured projects</span></div>
-    <div class="stat"><b>91.84%</b><span>Vulnerabilities reduced in AI-generated code</span></div>
-    <div class="stat"><b>0.902</b><span>F1-Score, security research</span></div>
-    <div class="stat"><b>351</b><span>EV models analysed</span></div>
-    <div class="stat"><b>2</b><span>Basketball championships</span></div>
+    <div class="stat"><b>3.54</b><span>GPA, BINUS University</span></div>
+    <div class="stat"><b>3.78</b><span>Latest GPA, last semester</span></div>
+    <div class="stat"><b>35 hrs</b><span>Community services</span></div>
+    <div class="stat"><div class="pair"><b>2<small>National</small></b><b>7<small>Certified</small></b></div><span>Basketball championships</span></div>
     <div class="stat"><b>1</b><span>Hackathon entered</span></div>
+    <div class="stat"><b>1</b><span>Current project</span></div>
   </div>
 
   <div class="two">
